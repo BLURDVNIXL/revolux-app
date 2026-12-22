@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 68" width="220" height="68" fill="none">
+  <title>Scotch papier (masking tape)</title>
+  <path d="M8 10 L14 20 L6 31 L13 42 L7 54 L12 62 C78 59, 152 60, 210 61 L205 49 L213 38 L206 27 L214 15 L208 8 C144 10, 74 9, 8 10 Z" fill="#EDE4D2" fill-opacity="0.86" stroke="#CFC2AA" stroke-width="1"/>
+  <path d="M18 18 C82 19, 146 17, 198 18" stroke="#FAF5EA" stroke-width="2" stroke-opacity="0.55"/>
+  <path d="M22 46 C88 44, 148 47, 196 45" stroke="#D5C8AF" stroke-width="1.4" stroke-opacity="0.45"/>
+</svg>

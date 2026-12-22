@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" width="240" height="120" fill="none">
+  <title>Cercle tracé au crayon (double trait)</title>
+  <path d="M126 16 C64 12, 18 33, 20 62 C22 92, 74 106, 134 102 C192 98, 224 78, 220 50 C216 24, 168 12, 102 20" stroke="#1C1917" stroke-width="4" stroke-linecap="round"/>
+  <path d="M140 12 C72 16, 12 36, 16 66 C20 96, 82 110, 148 100 C204 92, 228 68, 214 42 C202 20, 152 10, 114 14" stroke="#1C1917" stroke-width="2.2" stroke-opacity="0.72" stroke-linecap="round"/>
+</svg>
